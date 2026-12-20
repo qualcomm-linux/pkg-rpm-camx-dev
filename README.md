@@ -7,8 +7,8 @@ This repository contains RPM packaging rules and scripts for the prebuilt,
 target-agnostic CamX usermode API headers. The header payload is provided for
 Kodiak camera consumers and contains no compiled libraries or binaries.
 
-The prebuilt CamX camera framework binaries and headers are available from
-[QArtifactory](https://qartifactory-edge.qualcomm.com/ui/native/qsc_releases/software/chip/component/camx.qclinux.0.0/).
+The prebuilt CamX camera framework binaries and headers are available from the
+[Qualcomm Software Center Nexus](https://softwarecenter.qualcomm.com/nexus/generic/software/chip/component/camx.qclinux.0.0/).
 
 The `c10s` branch contains the RPM packaging files. The `main` branch contains
 repository documentation and workflow support files.
@@ -23,8 +23,8 @@ repository documentation and workflow support files.
 | `LICENSE.txt` | License for the RPM packaging repository. |
 
 The prebuilt headers archive is not committed to this repository. `Source0` in
-the spec points to the QArtifactory release, and the checksum in `sources` is
-verified before the RPM is built.
+the spec points to the Qualcomm Software Center Nexus release, and the
+checksum in `sources` is verified before the RPM is built.
 
 ## Package
 
